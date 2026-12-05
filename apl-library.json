@@ -1,0 +1,20 @@
+{
+  "name": "jupyter_book",
+  "package": "jupyter-book",
+  "version": "1.0.0",
+  "title": "مكتبة jupyter_book — مكتبة jupyter_book للغة APL للغة APL",
+  "description": "مكتبة jupyter_book للغة APL. كلمات عربية للغة APL تلف حزمة jupyter_book.",
+  "entry": "jupyter_book_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jupyter-book"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jupyter_book"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jupyter_book"
+}
